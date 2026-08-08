@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Joviann career</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+         <style>
+            #banner{
+                height: 360px;
+                width: 100%;
+                object-fit: cover;
+            }
+         </style>
+    </head>
+    <body>
+        <div class="container">
+                <h1 class="text-center mt-2 mb-4">Joviann Career </h1>
+            <img  src="static/cytonn-photography-n95VMLxqM2I-unsplash.jpg" alt="" class="img-fluid" id="banner">
+            <h2 class="text-center mt-2 mb-4">About Jovian</h2>
+            <p class="lead">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean eget 
+                nunc et enim egestas suscipit. Proin auctor ornare facilisis. 
+                In hac habitasse platea dictumst. Curabitur eu diam non tortor
+                pretium finibus. Aliquam erat volutpat. Interdum et malesuada 
+                fames ac ante ipsum primis in faucibus. Donec lorem odio, posuere
+                posuere nunc sed, semper aliquam lacus. Curabitur malesuada a 
+                ante eget feugiat. Cras et rutrum diam. Ut finibus dolor vel 
+                turpis rhoncus luctus.
+            </p>
+
+            <h2 class="text-center  mt-2 mb-4">Open Position </h2>
+            <p>
+                {% for job in jobs %}
+                  {% include 'jobitem.html' %}
+                {% endfor %}
+            </p>
+            <div class="text-center">
+                 <button class="btn btn-primary bt-lg">Contact Us</button>
+                 <p>Copyright 2026,Jovian </p>
+            </div>
+           
+        </div>
+        
+    </body>
+</html>
